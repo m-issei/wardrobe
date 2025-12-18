@@ -1,0 +1,1 @@
+ALTER TABLE `clothing_items` MODIFY COLUMN `name` varchar(255);
